@@ -171,6 +171,7 @@ All API calls require an `appID` and `appKey`. Get your free API key at [develop
 
 - [API Reference](https://developer.schooldigger.com/docs)
 - [Get your free API key](https://developer.schooldigger.com)
+- [MCP server](https://github.com/SchoolDigger/schooldigger-mcp-server): use SchoolDigger data in Claude, ChatGPT and other AI assistants (Basic, Pro or Enterprise plan)
 - [SchoolDigger.com](https://www.schooldigger.com)
 
 ## Plans
